@@ -1,0 +1,2 @@
+# DotNetCoreSQLiteCrud
+Using EntityFamework
